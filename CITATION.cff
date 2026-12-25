@@ -9,6 +9,7 @@ authors:
     orcid: "https://orcid.org/0009-0004-3846-8829"
   - name: "iOS_ML contributors"
 repository-code: "https://github.com/alexsosn/iOS_ML"
+license: MIT
 keywords:
   - "machine learning"
   - "iOS"
