@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this list, please cite it using this metadata."
+type: software
+title: "Machine Learning for iOS"
+abstract: "A curated list of machine learning, AI and NLP resources for iOS developers."
+authors:
+  - family-names: Sosnovshchenko
+    given-names: Oleksandr
+    orcid: "https://orcid.org/0009-0004-3846-8829"
+  - name: "iOS_ML contributors"
+repository-code: "https://github.com/alexsosn/iOS_ML"
+keywords:
+  - "machine learning"
+  - "iOS"
